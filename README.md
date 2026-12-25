@@ -2,6 +2,8 @@
 
 Tcore — ChatGPT, Gemini va Claude’ga bitta chat oynasidan murojaat qilish uchun web-ilova. “Tcore” rejimi bir xil savolni uchta xizmatga bir vaqtda yuboradi va javoblarini alohida ko‘rsatadi; bu modellarning o‘zini bitta modelga birlashtirmaydi.
 
+**Render’da joylashtirish:** [Tcore’ni Render’da ishga tushirish](https://render.com/deploy?repo=https://github.com/minecraftuz961-hub/Tcore) tugmasini ochib, GitHub/Render’da tasdiqlang. Deploy paytida yangi `GEMINI_API_KEY` kiriting.
+
 ## Ishga tushirish
 
 1. Node.js 20.18 yoki yangirog‘ini o‘rnating.
