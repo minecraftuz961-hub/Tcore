@@ -12,6 +12,13 @@ Tcore — ChatGPT, Gemini va Claude’ga bitta chat oynasidan murojaat qilish uc
 
 Har bir kalit ixtiyoriy: sozlanmagan provayder uchun uning javob o‘rnida nima qilish kerakligi ko‘rsatiladi. Bitta provayder bilan suhbatlashish uchun chap paneldan uni tanlang.
 
+## Render’da joylashtirish
+
+1. GitHub orqali Render’ga kiring va **New → Blueprint** ni tanlang.
+2. `minecraftuz961-hub/Tcore` repository’ni tanlang. Render `render.yaml` sozlamalarini o‘qib web service yaratadi.
+3. Render so‘raganda yangi Gemini API kalitini `GEMINI_API_KEY` maxfiy environment variable’iga kiriting. Kalitni GitHub’ga yoki chatga qo‘ymang.
+4. Deploy tugagach Render ko‘rsatgan `.onrender.com` manzilidan Tcore’ni oching.
+
 ## Sozlamalar
 
 `.env` ichidagi o‘zgaruvchilar:
