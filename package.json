@@ -1,0 +1,13 @@
+{
+  "name": "tcore",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A single chat interface for OpenAI, Gemini, and Claude",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20.18"
+  }
+}

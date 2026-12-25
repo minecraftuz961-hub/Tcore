@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#10111a">
+    <title>Tcore — AI chat</title>
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand" href="/" aria-label="Tcore bosh sahifasi">
+          <span class="brand-mark">T</span>
+          <span>Tcore</span>
+          <span class="brand-version">AI</span>
+        </a>
+        <button class="new-chat" id="new-chat" type="button"><span>＋</span> Yangi suhbat</button>
+        <div class="sidebar-label">AI MODELLAR</div>
+        <label class="model-option selected" data-provider="all">
+          <input type="radio" name="provider" value="all" checked>
+          <span class="model-icon all-icon">✳</span>
+          <span class="model-copy"><strong>Tcore</strong><small>Uchovining javoblari</small></span>
+          <span class="model-dot"></span>
+        </label>
+        <label class="model-option" data-provider="openai">
+          <input type="radio" name="provider" value="openai">
+          <span class="model-icon openai-icon">◉</span>
+          <span class="model-copy"><strong>ChatGPT</strong><small>OpenAI</small></span>
+          <span class="model-dot"></span>
+        </label>
+        <label class="model-option" data-provider="gemini">
+          <input type="radio" name="provider" value="gemini">
+          <span class="model-icon gemini-icon">✦</span>
+          <span class="model-copy"><strong>Gemini</strong><small>Google</small></span>
+          <span class="model-dot"></span>
+        </label>
+        <label class="model-option" data-provider="claude">
+          <input type="radio" name="provider" value="claude">
+          <span class="model-icon claude-icon">✳</span>
+          <span class="model-copy"><strong>Claude</strong><small>Anthropic</small></span>
+          <span class="model-dot"></span>
+        </label>
+        <div class="sidebar-bottom">
+          <div class="secure-note"><span>♧</span><span>API kalitlaringiz serverda<br>saqlanadi, brauzerga berilmaydi.</span></div>
+          <div class="profile">
+            <div class="avatar">T</div>
+            <div class="profile-copy"><strong>Tcore</strong><small>AI yordamchi</small></div>
+            <span class="profile-menu">···</span>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main-panel">
+        <header class="topbar">
+          <div class="mobile-brand"><span class="brand-mark">T</span> Tcore</div>
+          <div class="topbar-mode"><span class="live-dot"></span> <span id="mode-label">Uchala model</span><span class="chevron">⌄</span></div>
+          <a class="github-link" href="https://github.com/minecraftuz961-hub/Tcore" target="_blank" rel="noreferrer">GitHub <span>↗</span></a>
+        </header>
+
+        <section class="conversation" id="conversation" aria-live="polite">
+          <div class="welcome" id="welcome">
+            <div class="welcome-orbit"><span>✳</span><i></i></div>
+            <div class="eyebrow"><span class="live-dot"></span> UCHINTA AI, BITTA CHAT</div>
+            <h1>Salom, men <span>Tcore</span>.</h1>
+            <p>ChatGPT, Gemini va Claude’dan bir vaqtda javob oling.<br>Yoki chap tomondan bittasini tanlang.</p>
+            <div class="suggestions">
+              <button type="button" class="suggestion"><span>✦</span> Murakkab mavzuni sodda tushuntir</button>
+              <button type="button" class="suggestion"><span>⌘</span> Menga reja tuzib ber</button>
+              <button type="button" class="suggestion"><span>↗</span> Uch xil fikr bilan solishtir</button>
+            </div>
+          </div>
+          <div class="messages" id="messages"></div>
+        </section>
+
+        <footer class="composer-wrap">
+          <form class="composer" id="chat-form">
+            <textarea id="prompt" rows="1" maxlength="4000" placeholder="Tcore’dan nimani so‘ramoqchisiz?" aria-label="Xabaringiz"></textarea>
+            <div class="composer-tools">
+              <span class="composer-hint"><kbd>Enter</kbd> yuborish <span class="hint-divider">·</span> <kbd>Shift + Enter</kbd> yangi qator</span>
+              <button class="send-button" id="send-button" type="submit" aria-label="Yuborish"><span>↑</span></button>
+            </div>
+          </form>
+          <p class="disclaimer">AI ba’zan xato qilishi mumkin. Muhim ma’lumotlarni tekshirib ko‘ring.</p>
+        </footer>
+      </main>
+    </div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>
